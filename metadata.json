@@ -1,0 +1,5 @@
+{
+  "name": "QuickReceipt Gen",
+  "description": "A sleek fintech receipt generator that creates downloadable transaction screenshots with custom names, amounts, and auto-generated transaction IDs.",
+  "requestFramePermissions": []
+}
